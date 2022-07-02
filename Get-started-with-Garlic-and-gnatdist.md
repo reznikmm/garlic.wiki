@@ -1,4 +1,4 @@
-Suppose you have [installed garlic and `gnatdist`](https://github.com/reznikmm/garlic/blob/topic/alire/Doc/install_guide.md). Let's create a simple distributed application.
+Suppose you have [installed garlic and `gnatdist`](https://github.com/reznikmm/garlic/blob/master/Doc/install_guide.md). Let's create a simple distributed application.
 
 ## Create a non-distributed ping program
 
